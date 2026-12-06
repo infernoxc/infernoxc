@@ -38,7 +38,24 @@ Everything a streamer needs next to OBS, in **one free program**:
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
+
+### 🎬 [ClipForge AI](https://github.com/infernoxc/ClipForge-App): gaming streams into clips and montages
+Turn hours of gaming streams into **highlight clips, beat-synced montages and ready-to-upload YouTube packages**, on your own Windows PC.
+- **Finds the moments worth posting:** reads the PUBG kill feed, listens for gunfire and your reactions, and tells your kills from your teammates'.
+- **Fix anything:** every highlight has an Edit window to drag the start and end.
+- **Montages cut to the beat,** with 42 styles, 30 caption designs and vertical, horizontal or square exports.
+- **Upload package:** thumbnail, title, description, tags and hashtags for every export.
+
+Free, local and private: your videos never leave your computer.
+
+[![Download](https://img.shields.io/github/v/release/infernoxc/ClipForge-App?label=download&color=e3141e)](https://github.com/infernoxc/ClipForge-App/releases/latest)
+![Windows](https://img.shields.io/badge/Windows-0078D4?logo=windows&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### 🚀 [IXC PC Ready](https://github.com/infernoxc/ixc-pc-ready)
 A free **performance toolkit for Windows gamers and streamers**:
@@ -52,7 +69,14 @@ Nothing changes until you press a button, and every change can be undone.
 ![Windows](https://img.shields.io/badge/Windows-0078D4?logo=windows&logoColor=white)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+</table>
+
+## 📦 More tools
+
+<table>
+<tr>
+<td colspan="2" valign="top">
 
 ### 📷 [IXC Camera](https://github.com/infernoxc/ixc-camera)
 Your webcam, upgraded: a new camera called **IXC Camera** that OBS, Discord, Zoom, Teams and browsers can pick like any webcam.
@@ -68,6 +92,7 @@ No driver, no OBS plugin, no cloud.
 </td>
 </tr>
 </table>
+
 
 ## 🛠️ What I work with
 ![OBS Studio](https://img.shields.io/badge/OBS%20Studio-302E31?logo=obsstudio&logoColor=white)
