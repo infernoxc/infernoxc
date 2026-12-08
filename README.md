@@ -29,7 +29,7 @@ I stream PUBG on Kick, and I build the tools I wish I had as a streamer: **light
 </tr>
 <tr>
 <td><b><a href="https://github.com/infernoxc/ixc-pc-ready">IXC PC Ready</a></b><br>Performance toolkit for gaming PCs</td>
-<td><a href="https://github.com/infernoxc/ixc-pc-ready/releases/download/v1.2.0/IXC-PC-Ready.exe"><img src="images/dl-pcready.svg" width="320" alt="Download IXC PC Ready"></a></td>
+<td><a href="https://github.com/infernoxc/ixc-pc-ready/releases/latest/download/IXC-PC-Ready.exe"><img src="images/dl-pcready.svg" width="320" alt="Download IXC PC Ready"></a></td>
 </tr>
 </table>
 
