@@ -16,6 +16,27 @@ I stream PUBG on Kick, and I build the tools I wish I had as a streamer: **light
 
 ---
 
+## ⬇ Download my apps
+
+<table>
+<tr>
+<td><b><a href="https://github.com/infernoxc/ixc-streamer">IXC Streamer</a></b><br>Music, chat and chat voice for OBS</td>
+<td><a href="https://github.com/infernoxc/ixc-streamer/releases/download/v3.4.0/IXC-Setup-v3.4.0.exe"><img src="images/dl-streamer.svg" width="320" alt="Download IXC Streamer"></a></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/infernoxc/ClipForge-App">ClipForge AI</a></b><br>Long gaming streams into clips and montages</td>
+<td><a href="https://github.com/infernoxc/ClipForge-App/releases/download/v0.5.0/ClipForge-Setup-0.5.0.exe"><img src="images/dl-clipforge.svg" width="320" alt="Download ClipForge AI"></a></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/infernoxc/ixc-pc-ready">IXC PC Ready</a></b><br>Performance toolkit for gaming PCs</td>
+<td><a href="https://github.com/infernoxc/ixc-pc-ready/releases/latest/download/IXC-PC-Ready.exe"><img src="images/dl-pcready.svg" width="320" alt="Download IXC PC Ready"></a></td>
+</tr>
+</table>
+
+**To install:** press Download, double-click the file, and follow the setup. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**.
+
+---
+
 ## 🧰 Projects
 
 <table>
@@ -27,7 +48,7 @@ Everything a streamer needs next to OBS, in **one free program**:
 - **Music player:** YouTube search, YouTube and Spotify links, a queue, playlists, song requests, and per-platform audio (Kick, Twitch or YouTube).
 - **Chat:** Twitch, Kick and YouTube chat in one OBS dock, with replies and `!command` suggestions.
 - **Chat voice:** natural **Indian and Hindi voices** (Azure).
-- **New in 3.3.2:** **channel point rewards** (song requests, skip, volume, sound effects), **20 sound effects**, and **alerts read aloud**.
+- **Rewards and alerts:** **channel point rewards** (song requests, skip, volume, sound effects), **20 sound effects**, and **alerts read aloud**.
 - **Also:** timers, overlays and a phone remote.
 
 [![Download](https://img.shields.io/github/v/release/infernoxc/ixc-streamer?label=download&color=e3141e)](https://github.com/infernoxc/ixc-streamer/releases/latest)
@@ -85,7 +106,7 @@ Your webcam, upgraded: a new camera called **IXC Camera** that OBS, Discord, Zoo
 
 No driver, no OBS plugin, no cloud.
 
-[![Download](https://img.shields.io/github/v/release/infernoxc/ixc-camera?label=download&color=e3141e)](https://github.com/infernoxc/ixc-camera/releases/latest)
+<a href="https://github.com/infernoxc/ixc-camera/releases/latest/download/IXC-Camera-Setup-x64.exe"><img src="images/dl-camera.svg" width="320" alt="Download IXC Camera"></a><br>
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![Windows 11](https://img.shields.io/badge/Windows%2011-0078D4?logo=windows11&logoColor=white)
 
